@@ -1,0 +1,177 @@
+
+.onboarding-screen {
+  width: 100%;
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 35px 18px 55px;
+}
+
+.onboarding-card {
+  width: min(100%, 650px);
+  padding: 30px;
+  border: 1px solid var(--border-color, rgba(255,255,255,.12));
+  border-radius: 22px;
+  background: var(--card-bg, #171827);
+  color: var(--text-color, #fff);
+  box-shadow: 0 18px 55px rgba(0,0,0,.18);
+}
+
+.onboarding-card h2 {
+  margin: 12px 0 8px;
+  font-size: 1.65rem;
+}
+
+.onboarding-description {
+  color: var(--muted-text, #a6a8b8);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.onboarding-progress {
+  width: 100%;
+  height: 6px;
+  background: var(--input-bg, #202235);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0 25px;
+}
+
+.onboarding-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8b75ff, #bd83ff);
+  border-radius: inherit;
+  transition: width .3s ease;
+}
+
+.onboarding-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  min-height: 180px;
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 5px 2px 20px;
+}
+
+.onboarding-message {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  max-width: 90%;
+}
+
+.onboarding-message.user {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+
+.onboarding-message.assistant {
+  align-self: flex-start;
+}
+
+.onboarding-avatar {
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #8064ee;
+  color: white;
+}
+
+.onboarding-bubble {
+  padding: 12px 15px;
+  border-radius: 15px 15px 15px 4px;
+  background: var(--input-bg, #202235);
+  color: var(--text-color, #fff);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.onboarding-message.user .onboarding-bubble {
+  background: #7055d9;
+  color: white;
+  border-radius: 15px 15px 4px 15px;
+}
+
+.onboarding-answer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color, rgba(255,255,255,.12));
+}
+
+.onboarding-answer-form input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border-color, #393b50);
+  border-radius: 11px;
+  background: var(--input-bg, #202235);
+  color: var(--text-color, #fff);
+  font: inherit;
+  outline: none;
+}
+
+.onboarding-answer-form input:focus {
+  border-color: #8b75ff;
+  box-shadow: 0 0 0 3px rgba(139,117,255,.15);
+}
+
+.onboarding-answer-form .primary-button,
+.onboarding-review .primary-button {
+  width: 100%;
+}
+
+.onboarding-skip {
+  border: none;
+  background: transparent;
+  color: var(--muted-text, #a6a8b8);
+  padding: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.onboarding-skip:hover {
+  color: #a994ff;
+}
+
+.onboarding-review {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.onboarding-review-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid var(--border-color, rgba(255,255,255,.12));
+  border-radius: 10px;
+  background: var(--input-bg, #202235);
+  overflow-wrap: anywhere;
+}
+
+.onboarding-review-row strong {
+  font-size: .85rem;
+  color: var(--muted-text, #a6a8b8);
+}
+
+.onboarding-review-row span {
+  line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+  .onboarding-card {
+    padding: 22px 17px;
+  }
+
+  .onboarding-message {
+    max-width: 96%;
+  }
+}
